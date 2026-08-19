@@ -5,7 +5,7 @@ from config import BACKEND_URL, DEBUG, FLASK_PORT
 
 app = Flask(__name__)
  
-
+ 
 @app.route('/')
 def index():
     return render_template('index.html')

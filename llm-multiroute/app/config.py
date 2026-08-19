@@ -3,7 +3,7 @@ import os
 
 def _bool_env(name: str, default: str) -> bool:
     return os.getenv(name, default).strip().lower() in ("1", "true", "yes", "on")
-
+ 
 
 class Settings:
     SERVER_PORT: int = int(os.getenv("SERVER_PORT", "8080"))
